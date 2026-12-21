@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-13",
+  "wiki_url": "https://fixsure.wiki",
+  "report_url": "https://fixsure.wiki/report",
+  "report_api_url": "",
+  "telemetry_url": "",
+  "security_programs": [
+    {
+      "name": "AhnLab Safe Transaction",
+      "keywords": ["ahnlab safe transaction", "안랩 세이프 트랜잭션"],
+      "desc": "은행·공공기관 결제 보안"
+    },
+    {
+      "name": "AhnLab Online Security",
+      "keywords": ["ahnlab online security", "안랩 온라인 시큐리티"],
+      "desc": "구형 인터넷뱅킹 보안"
+    },
+    {
+      "name": "TouchEn nxKey",
+      "keywords": ["touchen nxkey", "touchen", "터치엔"],
+      "desc": "키보드 입력 보안"
+    },
+    {
+      "name": "VeraPort",
+      "keywords": ["veraport", "베라포트"],
+      "desc": "공인인증서·금융 통합 설치"
+    },
+    {
+      "name": "IPinside LWS Agent",
+      "keywords": ["ipinside"],
+      "desc": "은행 인터넷뱅킹"
+    },
+    {
+      "name": "CrossEX",
+      "keywords": ["crossex", "크로스ex"],
+      "desc": "공공기관 전자문서"
+    },
+    {
+      "name": "INISAFE CrossWeb EX",
+      "keywords": ["inisafe", "이니세이프"],
+      "desc": "금융·공공 보안"
+    },
+    {
+      "name": "Delfino",
+      "keywords": ["delfino", "델피노"],
+      "desc": "기업·관공서 문서 보안"
+    },
+    {
+      "name": "nProtect",
+      "keywords": ["nprotect online security", "nprotect keycrypt", "nprotect netizen", "엔프로텍트"],
+      "exclude": ["gameguard"],
+      "desc": "키보드·화면 보안 (게임가드는 제외)"
+    },
+    {
+      "name": "AnySign",
+      "keywords": ["anysign", "애니사인"],
+      "desc": "전자서명"
+    },
+    {
+      "name": "MagicLine",
+      "keywords": ["magicline", "매직라인"],
+      "desc": "금융 단말 보안"
+    },
+    {
+      "name": "XecureWeb",
+      "keywords": ["xecureweb", "시큐어웹"],
+      "desc": "금융 웹 보안"
+    },
+    {
+      "name": "WIZVERA",
+      "keywords": ["wizvera", "위즈베라"],
+      "desc": "인증서 이동·보안"
+    },
+    {
+      "name": "MarkAny",
+      "keywords": ["markany", "마크애니"],
+      "desc": "문서 DRM·워터마크"
+    },
+    {
+      "name": "SoftCamp",
+      "keywords": ["softcamp", "소프트캠프"],
+      "desc": "기업 문서 보안"
+    }
+  ]
+}
